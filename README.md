@@ -1,8 +1,8 @@
-TP Data Visualization : Game of Thrones
+# TP Data Visualization : Game of Thrones
 
 Ce projet est une visualisation interactive des relations entre les personnages de la série Game of Thrones, réalisée à l'aide de la bibliothèque D3.js (v7). Il représente le réseau social sous forme de matrice d'adjacence.
 
- Fonctionnalités :
+ ## Fonctionnalités :
 
     Matrice d'Adjacence : Chaque carré représente une interaction entre deux personnages.
 
@@ -22,7 +22,7 @@ Ce projet est une visualisation interactive des relations entre les personnages 
 
         Influences (Trie par popularité).
 
-Comment lancer le projet :
+## Comment lancer le projet :
 
     Avec VS Code (Recommandé)
 
